@@ -1,0 +1,135 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #adced8ff;
+}
+
+h1 {
+  background: #0059ffff;;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 12px;
+  margin: 20px 0;
+  font-size: 26px;
+  transition: 0.3s;
+}
+
+h1:hover {
+  transform: scale(1.05);
+  background-color: purple;
+}
+
+.kartu {
+  width: 300px;
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 60px;
+  text-align: center;
+  border: 2px solid black;
+  transition: 0.3s ease;
+
+}
+
+.kartu img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.kartu:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+  box-shadow: 5px 8px 15px rgba(0,0,0,0.4);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #f2f2f2;
+  margin: 6px 0;
+  padding: 8px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+#bola:hover {
+  background: #00ffaaff;
+  transform: scale(1.05);
+}
+
+#basket:hover {
+  background: #07ff13ff;
+  transform: scale(1.05);
+}
+
+#coding:hover {
+  background: #00a2ffff;
+  transform: scale(1.05);
+}
+
+.button {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 20px;
+}
+
+#hijau {
+  width: 300px;
+  height: 100px;
+  border-radius: 10px;
+  margin: 10px;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  transition: 0.3s ease;
+  background-color: black;
+}
+
+#biru {
+  width: 250px;
+  height: 100px;
+  align-items: center;
+  border-radius: 10px;
+  margin: 10px;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  transition: 0.3s ease;
+  background-color: black;
+}
+#merah {
+  width: 200px;
+  height: 100px;
+  border-radius: 10px;
+  margin: 10px;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  transition: 0.3s ease;
+  background-color: black;
+}
+
+#hijau:hover {
+  background-color: green;
+  transform: scale(1.08);
+}
+
+#biru:hover {
+  background-color: blue;
+  transform: scale(1.08);
+}
+
+#merah:hover {
+  background-color: red;
+  transform: scale(1.08);
+}
